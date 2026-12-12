@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fozen"
+version = "0.1.0"
+description = "Fozen-2: Fast phone-native hybrid plastic-neuron AI architecture (Project Infinity)"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "tokenizers>=0.20",
+]
+
+[project.scripts]
+fozen = "fozen.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["fozen*"]
